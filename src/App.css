@@ -1,0 +1,66 @@
+.Header {
+  display: flex;
+  justify-content: space-between;
+  max-height: 180px;
+  padding: 10px 30px;
+}
+
+.Header-Left,
+.Header-Right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.Header-Left_main,
+.Header-Right_main {
+  font-weight: 500;
+  font-size: 21px;
+  text-decoration: none;
+  color: #ffffff;
+  transition: color 0.16s;
+}
+
+.Header-Left_main:hover,
+.Header-Right_main:hover {
+  color: rgb(139, 39, 161);
+}
+
+.Header-Right_main {
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(139, 39, 161, 0.4);
+  padding: 20px;
+  border-radius: 18px;
+}
+
+.Header-Right_main:hover {
+  color: black;
+}
+
+.Header-Right_main::before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  background-image: url(./assets/calendarImage.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.Footer {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 45px 50px 30px 50px;
+  border-radius: 6px 6px 0 0;
+}
+
+.Footer>div>h3 {
+  padding: 0 0 12px;
+}

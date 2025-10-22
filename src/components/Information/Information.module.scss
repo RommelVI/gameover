@@ -1,0 +1,75 @@
+.GameOver_Information {
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    gap: 30px;
+
+    .GameOver_Information_cubicks_box_1,
+    .GameOver_Information_cubicks_box_2 {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        width: 50%;
+
+        .GameOver_Information_cubicks_box_1_1{
+            background-image: url(./images/ck3image.jpg);
+        }
+        .GameOver_Information_cubicks_box_1_2{
+            background-image: url(./images/gonki.jpg);
+        }
+        .GameOver_Information_cubicks_box_1_3{
+            background-image: url(./images/action.jpg);
+        }
+        .GameOver_Information_cubicks_box_1_4{
+            background-image: url(./images/rpg.jpg);
+        }
+
+        >* {
+            display: flex;
+            align-items: flex-end;
+            flex: 1 1 40%;
+            height: 300px;
+            border-radius: 12px;
+            color: white;
+            padding: 24px;
+            font-weight: 600;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 0 10px rgba(139, 39, 161, 0.7);
+            transition: transform 0.16s, box-shadow 0.16s;
+            cursor: pointer;
+        }
+
+        >*:hover{
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(139, 39, 161, 1);
+        }
+    }
+
+    .GameOver_Information_cubicks_box_2 {
+
+        >* {
+            flex: 1 1 40%;
+            height: 100%;
+            font-size: 18px;
+            font-weight: 100;
+            box-shadow: 0 0 10px rgba(139, 39, 161, 0.7);
+            transition: transform 0.16s, box-shadow 0.16s;
+            cursor: pointer;
+        }
+        >*:hover{
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(139, 39, 161, 1);
+        }
+
+        .GameOver_Information_cubicks_box_2_5{
+            background-image: url(./images/fifa.jpg);
+        }
+
+        .GameOver_Information_cubicks_box_2_6{
+            background-image: url(./images/farcry.jpg);
+        }
+    }
+}

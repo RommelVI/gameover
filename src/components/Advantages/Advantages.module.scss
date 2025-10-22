@@ -1,0 +1,27 @@
+.GameOver_Advantages {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+
+    .GameOver_Advantages_competitions_1,
+    .GameOver_Advantages_competitions_2,
+    .GameOver_Advantages_competitions_3 {
+        display: flex;
+        flex: 1 1 30%;
+        gap: 18px;
+
+        img {
+            max-width: 100px;
+        }
+
+        >div {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+
+            p {
+                font-size: 10px;
+            }
+        }
+    }
+}

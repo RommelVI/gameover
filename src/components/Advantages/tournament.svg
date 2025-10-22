@@ -1,0 +1,40 @@
+<!-- 8-team bracket — white lines, transparent background -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" aria-hidden="true">
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left side (4 matches) -->
+    <!-- Match lines and team ticks -->
+    <!-- Top quarter -->
+    <path d="M20 20h60" />
+    <path d="M20 60h60" />
+    <path d="M80 20v40" />
+    <path d="M80 40h60" />
+    <!-- Second quarter -->
+    <path d="M20 100h60" />
+    <path d="M20 140h60" />
+    <path d="M80 100v40" />
+    <path d="M80 120h60" />
+
+    <!-- Right side (mirror) -->
+    <path d="M340 20h-60" />
+    <path d="M340 60h-60" />
+    <path d="M280 20v40" />
+    <path d="M220 40h60" />
+    <path d="M340 100h-60" />
+    <path d="M340 140h-60" />
+    <path d="M280 100v40" />
+    <path d="M220 120h60" />
+
+    <!-- Semifinal connectors -->
+    <path d="M140 40h40" />
+    <path d="M140 120h40" />
+    <path d="M220 40v80" />
+
+    <!-- Final connector to center -->
+    <path d="M180 80h60" />
+    <path d="M240 80v60" />
+    <path d="M240 140h-60" />
+
+    <!-- Optional center champion circle -->
+    <circle cx="180" cy="110" r="14" stroke="#fff" stroke-width="3" fill="none"/>
+  </g>
+</svg>
